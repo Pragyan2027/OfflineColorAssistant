@@ -1,0 +1,7 @@
+image,response,time_taken_seconds
+test1.jpeg,"The main colours in the scene are brown, yellow and blue.",1.0515
+test2.jpg,"The main colours in the scene are black, white, green and pink.",0.4534
+test3.jpg,The umbrella appears green.,0.3378
+test4.jpg,"The main colours in the scene are yellow, grey, black and white.",0.402
+test5.jpg,The main colours in the scene are blue and grey.,0.3857
+test6.jpg,"The surfboard appears cyan, orange and green. A person has visible shades of brown, orange and cyan. A person has visible shades of brown, orange and cyan.",0.3723

@@ -1,0 +1,13 @@
+image,response,time_taken_seconds
+test1.jpeg,"The prominent regions in the scene contain shades of yellow, beige, brown and cream.",0.6419
+test10.jpg,"A person has visible shades of grey, black and red.",0.3319
+test11.jpg,"The prominent regions in the scene contain shades of brown, orange, beige and blue.",0.3259
+test12.jpg,The lighting is too low to identify colours reliably. Please try again in better lighting.,0.0055
+test2.jpg,"The prominent regions in the scene contain shades of grey, white, yellow and green.",0.4131
+test3.jpg,The prominent regions in the scene contain shades of green and grey.,0.4364
+test4.jpg,"The prominent regions in the scene contain shades of beige, grey, green and white.",0.4162
+test5.jpg,"The prominent regions in the scene contain shades of blue, grey and cyan.",0.3994
+test6.jpeg,"The prominent regions in the scene contain shades of brown, white, grey and beige.",0.2722
+test7.jpg,"The prominent regions in the scene contain shades of grey, yellow, orange and white.",0.2516
+test8.jpg,The vase appears cyan and white.,0.0819
+test9.jpg,"A person has visible shades of orange, blue and white.",0.1319

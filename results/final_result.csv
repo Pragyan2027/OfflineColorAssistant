@@ -1,0 +1,14 @@
+image,response,time_taken_seconds
+test1.jpeg,"The prominent regions in the scene contain shades of yellow, beige, brown, orange and cream.",0.7528
+test10.jpg,"The prominent regions in the scene contain shades of red, cream, white, pink and orange.",0.3623
+test11.jpg,"The prominent regions in the scene contain shades of brown, orange, grey and blue.",0.3587
+test12.jpg,The monochrome scene contains shades of grey and white.,0.243
+test13.jpg,"The prominent regions in the scene contain shades of grey, beige and cream.",1.1045
+test2.jpg,"The prominent regions in the scene contain shades of white, green, grey, yellow and pink.",0.3769
+test3.jpg,"The prominent regions in the scene contain shades of green, cyan, yellow, grey and white.",0.2754
+test4.jpg,"The prominent regions in the scene contain shades of grey, green, white and black.",0.3246
+test5.jpg,"The prominent regions in the scene contain shades of blue, cyan, green and beige.",0.3301
+test6.jpeg,"The prominent regions in the scene contain shades of white, grey, black, green and yellow.",0.3098
+test7.jpg,"The prominent regions in the scene contain shades of yellow, green, grey, white and black.",0.4509
+test8.jpg,"A prominent object contains shades of brown, yellow, green, orange and cyan.",0.4128
+test9.jpg,"A prominent object contains shades of brown, beige, pink, red and white.",0.3369

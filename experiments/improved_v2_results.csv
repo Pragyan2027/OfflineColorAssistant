@@ -1,0 +1,13 @@
+image,response,time_taken_seconds
+test1.jpeg,"The prominent regions in the scene contain shades of yellow, orange, brown, beige and cream.",0.9759
+test10.jpg,"The prominent regions in the scene contain shades of red, cream, white and orange.",0.4268
+test11.jpg,"The prominent regions in the scene contain shades of brown, orange, grey, cream and blue.",0.3729
+test12.jpg,"The prominent regions in the scene contain shades of grey, black and white.",0.1238
+test2.jpg,"The prominent regions in the scene contain shades of grey, green and white.",0.3378
+test3.jpg,"The prominent regions in the scene contain shades of green, grey, cyan and white.",0.3182
+test4.jpg,"The prominent regions in the scene contain shades of grey, beige, green, yellow and white.",0.4422
+test5.jpg,"The prominent regions in the scene contain shades of blue, cyan, green and beige.",0.4598
+test6.jpeg,"The prominent regions in the scene contain shades of white, grey, black, yellow and brown.",0.5239
+test7.jpg,"The prominent regions in the scene contain shades of yellow, green, grey, white and black.",0.3558
+test8.jpg,The vase appears cyan and white.,0.2487
+test9.jpg,"The person's upper-body region contains shades of red, orange, yellow, blue and white.",0.3445

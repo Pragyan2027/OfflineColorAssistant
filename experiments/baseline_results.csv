@@ -1,0 +1,8 @@
+image,response,time_taken_seconds
+test1.jpeg,"The main colours in the scene are brown, yellow and blue.",1.8341
+test2.jpg,"The main colours in the scene are black, white, green and pink.",1.29
+test3.jpg,The umbrella appears green.,0.643
+test4.jpg,"The main colours in the scene are yellow, grey, black and white.",0.5855
+test5.jpg,The main colours in the scene are blue and grey.,0.4244
+test6.jpeg,"The potted plant appears green, white and red.",0.3961
+test7.jpg,"A person has visible shades of grey, black and white.",0.3525
