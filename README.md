@@ -158,18 +158,7 @@ The prominent regions in the scene contain shades of brown, orange, grey and blu
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-    A[Input Image] --> B[Image Validation]
-    B --> C[Brightness and Saturation Analysis]
-    C --> D[Foreground and Saliency Analysis]
-    D --> E[Local YOLO Object Detection]
-    E --> F[Object Relevance and Region Selection]
-    F --> G[Adaptive K-means Colour Extraction]
-    G --> H[HSV Colour Mapping]
-    H --> I[Natural Language Response]
-    I --> J[Console Output or CSV]
-```
+![System Architecture](documentation/architecture(Offline).png)
 
 ## Processing Workflow
 
