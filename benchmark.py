@@ -89,7 +89,7 @@ average_cpu = (
 
 peak_cpu = max(cpu_samples, default=0)
 
-print("\n========== PERFORMANCE REPORT ==========")
+print("\nPERFORMANCE REPORT")
 
 print(f"Total execution time: {total_time:.4f} seconds")
 
@@ -103,4 +103,3 @@ print(f"Peak RAM usage: {peak_ram:.2f} MB")
 
 print(f"Exit code: {process.returncode}")
 
-print("========================================")

@@ -1,6 +1,4 @@
-
 import math
-
 
 def rank_objects(objects, image_shape):
 

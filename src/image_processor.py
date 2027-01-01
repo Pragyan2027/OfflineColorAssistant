@@ -1,4 +1,3 @@
-
 import cv2
 import numpy as np
 
@@ -27,7 +26,6 @@ def remove_uniform_background(image):
     if height < 10 or width < 10:
         return None
 
-    # Sample image borders
     border_pixels = np.concatenate([
         image[0, :, :],
         image[-1, :, :],
@@ -45,7 +43,7 @@ def remove_uniform_background(image):
         axis=1
     )
 
-    # Apply only when borders are mostly uniform
+
     uniform_ratio = np.mean(border_distance < 35)
 
     if uniform_ratio < 0.80:
@@ -107,7 +105,7 @@ def process_image(image, detector):
             "in better lighting."
         )
 
-    # Handle monochrome images
+    # For monochrome images
     saturation = hsv[:, :, 1]
 
     if np.mean(saturation < 25) >= 0.95:
