@@ -1,9 +1,7 @@
-
 import subprocess
 import sys
 import time
 import psutil
-
 
 command = [
     sys.executable,
