@@ -1,0 +1,104 @@
+<mxfile host="app.diagrams.net" agent="OfflineColorAssistant">
+  <diagram id="offline-color-architecture" name="Architecture">
+    <mxGraphModel dx="1067" dy="814" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="820" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=27;fontColor=#162D45;fontStyle=1;" value="Offline Color Assistant | System Architecture" vertex="1">
+          <mxGeometry height="36" width="1050" x="32" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#52677B;fontStyle=0;" value="Local CPU-based processing · image-to-text backend" vertex="1">
+          <mxGeometry height="25" width="1050" x="32" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="input" parent="1" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=2;fontColor=#ffffff;fontSize=18;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Input / CLI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;color:#41566B;&quot;&gt;Single image or image folder&lt;/span&gt;" vertex="1">
+          <mxGeometry height="66" width="300" x="410" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="pre" parent="1" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;strokeWidth=2;fontColor=#ffffff;fontSize=18;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Image validation &amp;amp; lighting&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;color:#41566B;&quot;&gt;HSV brightness and saturation&lt;/span&gt;" vertex="1">
+          <mxGeometry height="76" width="320" x="400" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="early" parent="1" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#FFF5E4;strokeColor=#D3AC6A;strokeWidth=2;fontColor=#162D45;fontSize=18;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Special-case response&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;color:#41566B;&quot;&gt;Unreadable / low-light warning&lt;br&gt;Monochrome colour extraction&lt;/span&gt;" vertex="1">
+          <mxGeometry height="95" width="260" x="825" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="mask" parent="1" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#6d8764;strokeColor=#3A5431;strokeWidth=2;fontColor=#ffffff;fontSize=18;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Foreground analysis&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;color:#41566B;&quot;&gt;Saliency + uniform background mask&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="330" x="140" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="yolo" parent="1" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#36393d;strokeWidth=2;fontSize=18;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Local object detection&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;color:#41566B;&quot;&gt;YOLOv8 Nano · CPU · local weights&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="330" x="650" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="region" parent="1" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;strokeWidth=2;fontSize=18;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Relevance &amp;amp; region selection&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;color:#41566B;&quot;&gt;Rank detections; prefer object crop,&lt;br&gt;then foreground mask, then full scene&lt;/span&gt;" vertex="1">
+          <mxGeometry height="79" width="390" x="365" y="433" as="geometry" />
+        </mxCell>
+        <mxCell id="color" parent="1" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#36393d;strokeWidth=2;fontSize=18;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Dominant colour extraction&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;color:#41566B;&quot;&gt;Adaptive K-means → HSV colour names&lt;/span&gt;" vertex="1">
+          <mxGeometry height="68" width="390" x="365" y="537" as="geometry" />
+        </mxCell>
+        <mxCell id="response" parent="1" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;strokeWidth=2;fontColor=#ffffff;fontSize=18;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Response generation&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;color:#41566B;&quot;&gt;Short, cautious text descriptions&lt;/span&gt;" vertex="1">
+          <mxGeometry height="68" width="390" x="365" y="632" as="geometry" />
+        </mxCell>
+        <mxCell id="output" parent="1" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#e3c800;strokeColor=#B09500;strokeWidth=2;fontColor=#000000;fontSize=18;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Output&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;color:#41566B;&quot;&gt;Console response or CSV + processing time&lt;/span&gt;" vertex="1">
+          <mxGeometry height="66" width="390" x="365" y="727" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" edge="1" parent="1" source="input" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#63768C;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5000;exitY=1.0000;entryX=0.5000;entryY=0.0000;" target="pre">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" source="pre" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#63768C;strokeWidth=2;endArrow=block;endFill=1;exitX=1.0000;exitY=0.5000;entryX=0.0000;entryY=0.5053;" target="early">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="pre" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#63768C;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5000;exitY=1.0000;entryX=0.5000;entryY=0.0000;" target="mask">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="298" />
+              <mxPoint x="305" y="298" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="pre" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#63768C;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5000;exitY=1.0000;entryX=0.5000;entryY=0.0000;" target="yolo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="298" />
+              <mxPoint x="815" y="298" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" source="mask" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#63768C;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5000;exitY=1.0000;entryX=0.2436;entryY=0.0000;" target="region">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="305" y="414" />
+              <mxPoint x="460" y="414" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge5" edge="1" parent="1" source="yolo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#63768C;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5000;exitY=1.0000;entryX=0.7564;entryY=0.0000;" target="region">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="815" y="414" />
+              <mxPoint x="660" y="414" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge6" edge="1" parent="1" source="region" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#63768C;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5000;exitY=1.0000;entryX=0.5000;entryY=0.0000;" target="color">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" edge="1" parent="1" source="color" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#63768C;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5000;exitY=1.0000;entryX=0.5000;entryY=0.0000;" target="response">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" edge="1" parent="1" source="response" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#63768C;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5000;exitY=1.0000;entryX=0.5000;entryY=0.0000;" target="output">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" edge="1" parent="1" source="early" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#63768C;strokeWidth=2;endArrow=block;endFill=1;exitX=1.0000;exitY=0.5053;entryX=1.0000;entryY=0.5000;" target="output">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="233" />
+              <mxPoint x="1100" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="normal" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=12;fontColor=#52677B;fontStyle=0;" value="Normal path" vertex="1">
+          <mxGeometry height="22" width="110" x="579" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="earlylabel" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=12;fontColor=#8A6B32;fontStyle=0;" value="Early exit" vertex="1">
+          <mxGeometry height="23" width="90" x="726" y="205" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
